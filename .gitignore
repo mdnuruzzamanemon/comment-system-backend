@@ -2,6 +2,7 @@
 node_modules/
 
 # Environment variables
+.env
 
 # Logs
 logs/
@@ -13,6 +14,7 @@ npm-debug.log*
 Thumbs.db
 
 # IDE
+.vscode/
 .idea/
 *.swp
 *.swo
@@ -20,4 +22,3 @@ Thumbs.db
 # Build
 dist/
 build/
-config.bat
